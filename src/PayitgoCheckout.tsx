@@ -4,7 +4,7 @@ import { createPortal } from 'react-dom';
 
 import type { PayitgoTokenId } from './coins.js';
 import { demoAdapter } from './demoAdapter.js';
-import { CloseIcon } from './icons.js';
+import { CloseIcon, PayitgoLogo } from './icons.js';
 import { sortOptions } from './price.js';
 import { css } from './styles.js';
 import type { PayitgoAdapter, PayitgoCheckoutState, PayitgoPayment, PayitgoResult, PayitgoTheme } from './types.js';
@@ -335,7 +335,7 @@ function CheckoutDialog({ onClose, payment, theme, adapter = demoAdapter, onSucc
           />
         )}
         {body}
-        <div className="payitgo-powered">Secured by <strong>payitgo</strong></div>
+        <div className="payitgo-powered">Secured by <PayitgoLogo /></div>
       </div>
     </div>
   );

@@ -1,13 +1,13 @@
 // All widget styles, added to the document once (useWidgetStyles). Prefixed so they
 // never collide with the host app; colours come from CSS variables set per instance.
 export const css = `
-.payitgo-overlay{--payitgo-bg:#110e22;--payitgo-card:#17132d;--payitgo-border:#2a2545;--payitgo-text:#f3f1ff;--payitgo-muted:#a09cba;
+.payitgo-overlay{color-scheme:dark;--payitgo-logo:#7363ff;--payitgo-bg:#0f163f;--payitgo-card:#182150;--payitgo-border:#2c3670;--payitgo-text:#f3f4ff;--payitgo-muted:#a9b0d6;
   --payitgo-accent-2:color-mix(in srgb,var(--payitgo-accent) 55%,#fff);--payitgo-tint:color-mix(in srgb,var(--payitgo-accent) 16%,transparent);
   --payitgo-warn-bg:rgba(245,158,11,.1);--payitgo-warn-border:rgba(245,158,11,.3);--payitgo-warn-text:#fbbf24;
   position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;
   background:rgba(4,3,10,.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);animation:payitgo-fade .18s ease-out;
   font-family:var(--payitgo-font,var(--font-inter,Inter),ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif);-webkit-font-smoothing:antialiased}
-.payitgo-overlay.payitgo-light{--payitgo-bg:#ffffff;--payitgo-card:#f7f5ff;--payitgo-border:#e6e3f3;--payitgo-text:#0f0b1e;--payitgo-muted:#6b6880;
+.payitgo-overlay.payitgo-light{color-scheme:light;--payitgo-logo:#5b3df5;--payitgo-bg:#ffffff;--payitgo-card:#f7f5ff;--payitgo-border:#e6e3f3;--payitgo-text:#0f0b1e;--payitgo-muted:#6b6880;
   --payitgo-accent-2:var(--payitgo-accent);--payitgo-tint:color-mix(in srgb,var(--payitgo-accent) 8%,transparent);
   --payitgo-warn-bg:#fffbeb;--payitgo-warn-border:#fde68a;--payitgo-warn-text:#92400e;background:rgba(15,11,30,.45)}
 .payitgo-overlay *,.payitgo-overlay *::before,.payitgo-overlay *::after{box-sizing:border-box}
@@ -116,8 +116,9 @@ a.payitgo-btn{text-decoration:none}
 .payitgo-tag-warn{color:var(--payitgo-warn-text);background:var(--payitgo-warn-bg);border-color:var(--payitgo-warn-border)}
 .payitgo-status-icon.payitgo-warn{background:var(--payitgo-warn-bg);color:var(--payitgo-warn-text)}
 .payitgo-spin{animation:payitgo-spin 1s linear infinite}
-.payitgo-powered{margin-top:18px;text-align:center;font-size:11.5px;color:var(--payitgo-muted)}
-.payitgo-powered strong{color:var(--payitgo-text);font-weight:600}
+.payitgo-powered{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px;font-size:12px;color:var(--payitgo-muted)}
+.payitgo-logo{height:17px;width:auto;flex:none;color:var(--payitgo-text)}
+.payitgo-logo-loop{fill:var(--payitgo-logo)}
 @keyframes payitgo-fade{from{opacity:0}}
 @keyframes payitgo-rise{from{opacity:0;transform:translateY(8px) scale(.985)}}
 @keyframes payitgo-spin{to{transform:rotate(360deg)}}
